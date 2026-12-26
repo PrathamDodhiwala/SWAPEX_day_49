@@ -1,0 +1,2 @@
+# Business insights
+Synthetic debt principal INR 106,500,000; annualised base interest INR 7,861,006.41. +100 bp changes annualised interest by INR 746,561.65 and derivative PV by INR 2,346,620.00. These are different measures and must not be added as a hedge effectiveness ratio. Gross cap/collar protection excludes premiums.

@@ -1,0 +1,5 @@
+strategy,notional,fixed_or_cap,floor,premium_included
+swap,70000000.0,0.065,0,False
+cap,70000000.0,0.07,0,False
+collar,70000000.0,0.07,0.045,False
+half_swap,35000000.0,0.065,0,False

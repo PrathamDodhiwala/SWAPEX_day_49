@@ -1,0 +1,13 @@
+scenario,short_shift,long_shift,vol_multiplier,basis
+base,0,0,1,0
+up100,0.01,0.01,1,0
+down100,-0.01,-0.01,1,0
+steepen,-0.005,0.01,1,0
+flatten,0.01,-0.005,1,0
+short,0.02,0,1,0
+long,0,0.02,1,0
+vol_up,0,0,1.5,0
+vol_down,0,0,0.5,0
+basis,0,0,1,0.005
+negative,-0.09,-0.09,1,0
+combined,0.02,0.01,1.5,0.005

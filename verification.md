@@ -1,0 +1,2 @@
+# Verification
+Reference scripts executed. CSV rectangularity checked for all 22 files. Funding sum, base stress and swap par relationship asserted. 372 fixtures are expected results, not application passes. No independent second-engine verification, workbook recalculation or full visual QA performed. Some validation fixtures lack complete scale inputs; consult reference.py. Workbook sheets include repeated reference tables, not fully independent live models.
